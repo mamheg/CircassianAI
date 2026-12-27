@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.wav
+*.ogg
+*.mp3
+*.ckpt
+*.safetensors
